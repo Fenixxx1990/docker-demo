@@ -12,9 +12,6 @@ WORKDIR /app
 
 COPY package*.json ./
 
-# 2. Обновляем npm (опционально, но полезно для стабильности)
-RUN npm install -g npm@latest
-
 RUN npm install
 
 COPY . .
