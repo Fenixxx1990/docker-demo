@@ -24,7 +24,7 @@ RUN npm install @types/minimatch --save-dev
 
 ARG env=prod
 # Запускаем билд фронтенда
-RUN CI=false SKIP_PREFLIGHT_CHECK=true TSC_COMPILE_ON_ERROR=true PUBLIC_URL=http://127.0.0.1:3001 npm run build
+RUN CI=false SKIP_PREFLIGHT_CHECK=true TSC_COMPILE_ON_ERROR=true PUBLIC_URL=http://image.local npm run build
 
 # --- Финальный этап на Nginx ---
 FROM nginx:1.13
